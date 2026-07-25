@@ -1,0 +1,23 @@
+tools/tts_tool.py
+  s_4c910f9a1a7957::t_0f8f980466a7a6 16,54,184-185,242,412,2067-2080,2244-2345,2627-2637,2703,2809-2810
+hermes_cli/config.py
+  s_4c910f9a1a7957::t_dcd4cb105b9539 2200,2270-2276
+agent/tts_registry.py
+  s_4c910f9a1a7957::t_1da30d75422e0d 60
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.6.14",
+  "base_commit_sha": "e0d44410f68354451fa77aaf7d64520aeff188a3",
+  "prompts": {},
+  "sessions": {
+    "s_4c910f9a1a7957": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "019f7916-c1c0-7651-b774-1ee9e4dec9fb",
+        "model": "gpt-5.6-sol"
+      },
+      "human_author": "Nami4D <hello@nami4d.tech>"
+    }
+  }
+}
