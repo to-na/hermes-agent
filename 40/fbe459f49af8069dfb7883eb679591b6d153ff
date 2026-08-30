@@ -1,0 +1,42 @@
+locales/af.yaml
+  h_b6140e9e338a39 262-263,266
+locales/de.yaml
+  h_b6140e9e338a39 262-263,266
+locales/fr.yaml
+  h_b6140e9e338a39 262-263,266
+locales/ga.yaml
+  h_b6140e9e338a39 266-267,270
+locales/hu.yaml
+  h_b6140e9e338a39 262-263,266
+locales/it.yaml
+  h_b6140e9e338a39 262-263,266
+locales/ja.yaml
+  h_b6140e9e338a39 262-263,266
+locales/ko.yaml
+  h_b6140e9e338a39 262-263,266
+locales/pt.yaml
+  h_b6140e9e338a39 262-263,266
+locales/ru.yaml
+  h_b6140e9e338a39 262-263,266
+locales/tr.yaml
+  h_b6140e9e338a39 262-263,266
+locales/uk.yaml
+  h_b6140e9e338a39 262-263,266
+locales/zh-hant.yaml
+  h_b6140e9e338a39 262-263,266
+locales/zh.yaml
+  h_b6140e9e338a39 262-263,266
+tests/agent/test_i18n.py
+  h_b6140e9e338a39 143-189
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.0",
+  "base_commit_sha": "40fbe459f49af8069dfb7883eb679591b6d153ff",
+  "prompts": {},
+  "humans": {
+    "h_b6140e9e338a39": {
+      "author": "to-na <43640969+to-na@users.noreply.github.com>"
+    }
+  }
+}
